@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0b0f0d">
+<meta name="apple-mobile-web-app-title" content="2º Vigilante">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Cronômetro Flash</title>
+<style>
+  :root {
+    --bg: #0b0f0d;
+    --ink: #e8f5ee;
+    --dim: #5d7a6b;
+    --green: #22e06b;
+    --green-deep: #0fa84d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4vh;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  /* Camada verde que cobre a tela inteira durante o pulso */
+  .flash-layer {
+    position: fixed;
+    inset: 0;
+    background: var(--green);
+    z-index: 50;
+    display: none;
+    pointer-events: none;
+  }
+  .flash-layer.on { display: block; }
+
+  .label {
+    font-size: 13px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--dim);
+    transition: color 120ms ease;
+  }
+
+  .counter-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .done-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    background: var(--bg);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7vh;
+    padding: 6vw;
+    text-align: center;
+  }
+  .done-screen.show { display: flex; }
+  .done-msg {
+    font-size: clamp(38px, 11vw, 90px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    color: var(--green);
+    max-width: 94vw;
+  }
+  .count {
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(140px, 46vw, 300px);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--green);
+    transition: transform 90ms ease;
+  }
+  .count.bump { transform: scale(1.12); }
+  .count-label {
+    font-size: 13px;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+
+  .time {
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(28px, 8vw, 44px);
+    font-weight: 200;
+    letter-spacing: -0.02em;
+    color: var(--dim);
+  }
+
+  .sub {
+    font-size: 15px;
+    color: var(--dim);
+    text-align: center;
+    max-width: 280px;
+    line-height: 1.5;
+    transition: color 120ms ease;
+  }
+
+  .controls { display: flex; gap: 16px; }
+
+  button {
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 18px 44px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 80ms ease, background 150ms ease, color 150ms ease;
+  }
+  button:active { transform: scale(0.96); }
+
+  .btn-main {
+    background: var(--green);
+    color: #04130a;
+    border: 2px solid var(--green);
+  }
+  .btn-main.running {
+    background: transparent;
+    color: var(--green);
+  }
+  .btn-reset {
+    background: transparent;
+    color: var(--dim);
+    border: 2px solid #1d2a23;
+  }
+
+  .pulse-dot {
+    position: fixed;
+    top: max(20px, env(safe-area-inset-top));
+    right: 24px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #1d2a23;
+  }
+  .pulse-dot.on { background: var(--green-deep); box-shadow: 0 0 14px var(--green); }
+</style>
+</head>
+<body>
+
+  <div class="flash-layer" id="flash"></div>
+  <div class="pulse-dot" id="dot"></div>
+
+  <div class="done-screen" id="doneScreen">
+    <p class="done-msg">Meio-dia/Meia-noite completo(a) Venerável Mestre</p>
+    <button class="btn-main" id="doneReset">Reiniciar</button>
+  </div>
+
+  <div class="label">Aplicativo do 2o. Vigilante</div>
+
+  <div class="counter-wrap">
+    <div class="count" id="count">0</div>
+    <div class="count-label">batidas</div>
+  </div>
+
+  <div class="time" id="display">-00:05.0</div>
+
+  <div class="controls">
+    <button class="btn-main" id="startBtn">Iniciar</button>
+    <button class="btn-reset" id="resetBtn">Zerar</button>
+  </div>
+
+  <div class="sub" id="hint">A tela pisca em verde e toca um bipe a cada 2 segundos. Deixe o som ligado.</div>
+
+<script>
+(function () {
+  const display = document.getElementById('display');
+  const startBtn = document.getElementById('startBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const dot = document.getElementById('dot');
+  const flash = document.getElementById('flash');
+  const count = document.getElementById('count');
+  const doneScreen = document.getElementById('doneScreen');
+  const doneReset = document.getElementById('doneReset');
+  const body = document.body;
+
+  let pulseCount = 0;
+
+  let running = false;
+  let finished = false;
+  let startTime = 0;
+  let elapsedBefore = 0;
+  let nextPulse = 2000;
+  let rafId = null;
+  let audioCtx = null;
+  let wakeLock = null;
+  const MAX_BEATS = 12; // para automaticamente na 12ª batida
+
+  function format(ms) {
+    const sign = ms < 0 ? '-' : '';
+    const a = Math.abs(ms);
+    const totalSec = a / 1000;
+    const m = Math.floor(totalSec / 60);
+    const s = Math.floor(totalSec % 60);
+    const d = Math.floor((a % 1000) / 100);
+    return sign + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0') + '.' + d;
+  }
+
+  function beep() {
+    if (!audioCtx) return;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = 880;
+    gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.35, audioCtx.currentTime + 0.01);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.18);
+    osc.connect(gain).connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.2);
+  }
+
+  function pulse() {
+    pulseCount += 1;
+    count.textContent = pulseCount;
+    count.classList.add('bump');
+    setTimeout(() => count.classList.remove('bump'), 120);
+    flash.classList.add('on');
+    dot.classList.add('on');
+    beep();
+    // Vibra em aparelhos que suportam (Android). No iPhone, o Safari ignora.
+    if (navigator.vibrate) navigator.vibrate(200);
+    setTimeout(() => {
+      flash.classList.remove('on');
+      dot.classList.remove('on');
+    }, 600);
+    if (pulseCount >= MAX_BEATS) finish();
+  }
+
+  function tick() {
+    if (!running) return;
+    const elapsed = elapsedBefore + (performance.now() - startTime);
+    display.textContent = format(elapsed);
+    if (elapsed >= nextPulse) {
+      pulse(); // pode chamar finish() na 12ª batida
+      nextPulse += 2000;
+    }
+    if (!running) return; // parou na 12ª batida
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function finish() {
+    running = false;
+    finished = true;
+    elapsedBefore += performance.now() - startTime; // congela o tempo
+    doneScreen.classList.add('show');
+    startBtn.textContent = 'Reiniciar';
+    startBtn.classList.remove('running');
+    if (rafId) cancelAnimationFrame(rafId);
+    if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
+  }
+
+  async function requestWakeLock() {
+    try {
+      if ('wakeLock' in navigator) {
+        wakeLock = await navigator.wakeLock.request('screen');
+      }
+    } catch (e) { /* ok, segue sem */ }
+  }
+
+  function start() {
+    if (!audioCtx) {
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {}
+    }
+    if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    const freshStart = (elapsedBefore === 0);
+    running = true;
+    startTime = performance.now();
+    startBtn.textContent = 'Pausar';
+    startBtn.classList.add('running');
+    requestWakeLock();
+    if (freshStart) {
+      pulseCount = 0;
+      nextPulse = 0;          // primeira batida ao chegar em 0
+      elapsedBefore = -5000;  // contagem regressiva de 5 segundos
+    }
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function pause() {
+    running = false;
+    elapsedBefore += performance.now() - startTime;
+    startBtn.textContent = 'Continuar';
+    startBtn.classList.remove('running');
+    if (rafId) cancelAnimationFrame(rafId);
+    if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
+  }
+
+  function reset() {
+    running = false;
+    finished = false;
+    elapsedBefore = 0;
+    nextPulse = 2000;
+    pulseCount = 0;
+    count.textContent = '0';
+    doneScreen.classList.remove('show');
+    display.textContent = '-00:05.0';
+    startBtn.textContent = 'Iniciar';
+    startBtn.classList.remove('running');
+    if (rafId) cancelAnimationFrame(rafId);
+    if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
+  }
+
+  startBtn.addEventListener('click', () => {
+    if (finished) { reset(); start(); return; }
+    running ? pause() : start();
+  });
+  resetBtn.addEventListener('click', reset);
+  doneReset.addEventListener('click', reset);
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && running) requestWakeLock();
+  });
+})();
+</script>
+</body>
+</html>
